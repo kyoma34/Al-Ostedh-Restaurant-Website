@@ -21,6 +21,10 @@ Hosted on Netlify and connected to this repository: every push to `main` redeplo
 
 Most everyday changes (a price, a dish, opening hours, wording) only need `js/content.js`.
 
+## Deploy
+
+The site is deployed on **Netlify** at <https://al-ostedh-restaurant-website.netlify.app>.
+
 ## Run it locally
 
 No build step — it's plain HTML, CSS and JavaScript. From this folder:
@@ -34,15 +38,4 @@ then open <http://localhost:8080>. (Or use the VS Code **Live Server** extension
 After changing `css/styles.css` or a file in `js/`, bump the `?v=` number on its link in `index.html`
 so visitors' browsers fetch the new version.
 
-## Deploy
 
-The site is deployed on **Netlify** at <https://al-ostedh-restaurant-website.netlify.app>.
-To publish a change, commit and push to `main`; Netlify rebuilds within about a minute:
-
-```bash
-git add -A
-git commit -m "describe the change"
-git push
-```
-
-No build command is needed: Netlify publishes the repository root as-is.
