@@ -5,6 +5,10 @@ Tacos, burgers, sandwiches, pizza and makloub — dine in, takeaway, or delivery
 
 The site is available in **French, English and Arabic** (with right-to-left layout for Arabic).
 
+**Live site:** <https://al-ostedh-restaurant-website.netlify.app>
+
+Hosted on Netlify and connected to this repository: every push to `main` redeploys the site automatically.
+
 ## Structure
 
 | Path | What it is |
@@ -32,4 +36,13 @@ so visitors' browsers fetch the new version.
 
 ## Deploy
 
-Any static host works (Netlify, GitHub Pages, Cloudflare Pages): publish the repository root as-is.
+The site is deployed on **Netlify** at <https://al-ostedh-restaurant-website.netlify.app>.
+To publish a change, commit and push to `main`; Netlify rebuilds within about a minute:
+
+```bash
+git add -A
+git commit -m "describe the change"
+git push
+```
+
+No build command is needed: Netlify publishes the repository root as-is.
