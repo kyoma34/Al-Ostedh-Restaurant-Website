@@ -1,0 +1,14 @@
+# Source material — not needed by the website (originals, menus, third-party photos)
+Media/
+
+# Notes copied from Google Maps (contains reviewers' names)
+A propos.txt
+
+# Local editor / assistant settings
+.claude/
+.vscode/
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
